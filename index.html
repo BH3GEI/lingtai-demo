@@ -55,15 +55,18 @@
         color: #F4F2ED;
       }
     </style>
-    <script type="module" crossorigin src="./assets/index-Bjzh9HcN.js"></script>
+    <script type="module" crossorigin src="./assets/index-DFBrimKh.js"></script>
   </head>
   <body>
     <div id="scene-root"></div>
     <div id="bridge-trigger">
-      <span id="conn-label">DEMO</span>
-      <input id="bridge-url" type="text" placeholder="ws://127.0.0.1:8787" />
-      <button id="btn-connect">Bridge</button>
-      <button id="btn-demo" class="secondary">Demo</button>
+      <span id="conn-label">DEMO SIMULATION</span>
+      <button id="btn-toggle-bridge" class="secondary">Bridge</button>
+      <span id="bridge-panel" style="display:none;align-items:center;gap:6px;">
+        <input id="bridge-url" type="text" placeholder="ws://127.0.0.1:8787" />
+        <button id="btn-connect">连接</button>
+        <button id="btn-demo" class="secondary">Demo</button>
+      </span>
     </div>
   </body>
 </html>
