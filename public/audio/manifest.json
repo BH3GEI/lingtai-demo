@@ -1,0 +1,1468 @@
+{
+  "version": "1",
+  "sampleRate": 24000,
+  "clips": {
+    "board-chair_en_ack": {
+      "file": "board-chair_en_ack.mp3",
+      "dur": 4.52,
+      "text": "Received. I am taking this to the board and will align on the objective first.",
+      "lang": "en"
+    },
+    "board-chair_en_status": {
+      "file": "board-chair_en_status.mp3",
+      "dur": 5.63,
+      "text": "Board chair here. I am reviewing your objective with the frontier models and preparing clear plans.",
+      "lang": "en"
+    },
+    "board-chair_en_progress": {
+      "file": "board-chair_en_progress.mp3",
+      "dur": 6.93,
+      "text": "The board is aligned on direction. Managers are turning plans into parallel tasks with clear acceptance checks.",
+      "lang": "en"
+    },
+    "board-chair_en_pause": {
+      "file": "board-chair_en_pause.mp3",
+      "dur": 4.76,
+      "text": "Understood. I am pausing new assignments and holding the current board discussion.",
+      "lang": "en"
+    },
+    "board-chair_en_continue": {
+      "file": "board-chair_en_continue.mp3",
+      "dur": 4.29,
+      "text": "Resuming now. The board and managers are moving on your objective again.",
+      "lang": "en"
+    },
+    "board-chair_zh_ack": {
+      "file": "board-chair_zh_ack.mp3",
+      "dur": 6.49,
+      "text": "收到。我会先召集董事会统一目标，再把结论交给项目经理分解。",
+      "lang": "zh"
+    },
+    "board-chair_zh_status": {
+      "file": "board-chair_zh_status.mp3",
+      "dur": 8.32,
+      "text": "董事会主席就位。正在与各位前沿模型审议你的目标，收敛方向和优先级。",
+      "lang": "zh"
+    },
+    "board-chair_zh_progress": {
+      "file": "board-chair_zh_progress.mp3",
+      "dur": 8.48,
+      "text": "董事会已形成方向决议，项目经理正在拆成并行工单，每张工单都附带验收标准。",
+      "lang": "zh"
+    },
+    "board-chair_zh_pause": {
+      "file": "board-chair_zh_pause.mp3",
+      "dur": 5.41,
+      "text": "明白。已暂停派发新工单，并保留当前讨论现场。",
+      "lang": "zh"
+    },
+    "board-chair_zh_continue": {
+      "file": "board-chair_zh_continue.mp3",
+      "dur": 5.72,
+      "text": "现在恢复推进，董事会与项目经理继续围绕你的目标协同。",
+      "lang": "zh"
+    },
+    "board-strategy_en_ack": {
+      "file": "board-strategy_en_ack.mp3",
+      "dur": 4.02,
+      "text": "Got it. Let me frame the options and trade offs before we commit.",
+      "lang": "en"
+    },
+    "board-strategy_en_status": {
+      "file": "board-strategy_en_status.mp3",
+      "dur": 6.08,
+      "text": "Strategy desk here. I am comparing alternative plans and checking which one matches your priority.",
+      "lang": "en"
+    },
+    "board-strategy_en_progress": {
+      "file": "board-strategy_en_progress.mp3",
+      "dur": 5.94,
+      "text": "We have three candidate approaches. I am weighing scope, schedule, and risk for each.",
+      "lang": "en"
+    },
+    "board-strategy_en_pause": {
+      "file": "board-strategy_en_pause.mp3",
+      "dur": 3.76,
+      "text": "Pausing here. I will keep the options open for when you return.",
+      "lang": "en"
+    },
+    "board-strategy_en_continue": {
+      "file": "board-strategy_en_continue.mp3",
+      "dur": 4.56,
+      "text": "Back to it. Comparing options and choosing the strongest plan for the next step.",
+      "lang": "en"
+    },
+    "board-strategy_zh_ack": {
+      "file": "board-strategy_zh_ack.mp3",
+      "dur": 5.58,
+      "text": "好的。我会先把可选方案和取舍摆清楚，再决定走哪条路。",
+      "lang": "zh"
+    },
+    "board-strategy_zh_status": {
+      "file": "board-strategy_zh_status.mp3",
+      "dur": 7.39,
+      "text": "战略席位就位。正在比较不同推进路径，找出最贴合你优先级的那一种。",
+      "lang": "zh"
+    },
+    "board-strategy_zh_progress": {
+      "file": "board-strategy_zh_progress.mp3",
+      "dur": 6.36,
+      "text": "已收敛出三条候选路线，正在逐条评估范围、工期和风险。",
+      "lang": "zh"
+    },
+    "board-strategy_zh_pause": {
+      "file": "board-strategy_zh_pause.mp3",
+      "dur": 4.06,
+      "text": "先停在这里，候选方案会保留原样。",
+      "lang": "zh"
+    },
+    "board-strategy_zh_continue": {
+      "file": "board-strategy_zh_continue.mp3",
+      "dur": 4.64,
+      "text": "继续评估候选路线，马上收敛到最优方案。",
+      "lang": "zh"
+    },
+    "board-arch_en_ack": {
+      "file": "board-arch_en_ack.mp3",
+      "dur": 3.09,
+      "text": "Clear. I will check how the pieces fit together before we build.",
+      "lang": "en"
+    },
+    "board-arch_en_status": {
+      "file": "board-arch_en_status.mp3",
+      "dur": 4.57,
+      "text": "Architecture desk here. I am mapping modules and interfaces so the swarm avoids rework.",
+      "lang": "en"
+    },
+    "board-arch_en_progress": {
+      "file": "board-arch_en_progress.mp3",
+      "dur": 4.65,
+      "text": "Interface rules are set. Parallel workers can now build against a stable contract.",
+      "lang": "en"
+    },
+    "board-arch_en_pause": {
+      "file": "board-arch_en_pause.mp3",
+      "dur": 3.06,
+      "text": "Paused. I will hold interface changes until you say go.",
+      "lang": "en"
+    },
+    "board-arch_en_continue": {
+      "file": "board-arch_en_continue.mp3",
+      "dur": 3.19,
+      "text": "Resuming architecture review and keeping module rules stable.",
+      "lang": "en"
+    },
+    "board-arch_zh_ack": {
+      "file": "board-arch_zh_ack.mp3",
+      "dur": 5.38,
+      "text": "明白。动工之前，我会先把模块边界和接口关系理顺。",
+      "lang": "zh"
+    },
+    "board-arch_zh_status": {
+      "file": "board-arch_zh_status.mp3",
+      "dur": 6.91,
+      "text": "架构席位就位。正在梳理模块职责与接口契约，减少并行返工。",
+      "lang": "zh"
+    },
+    "board-arch_zh_progress": {
+      "file": "board-arch_zh_progress.mp3",
+      "dur": 6.1,
+      "text": "核心接口边界已经确定，并行工位可以按统一契约各自推进。",
+      "lang": "zh"
+    },
+    "board-arch_zh_pause": {
+      "file": "board-arch_zh_pause.mp3",
+      "dur": 4.05,
+      "text": "架构改动已暂停，接口保持稳定。",
+      "lang": "zh"
+    },
+    "board-arch_zh_continue": {
+      "file": "board-arch_zh_continue.mp3",
+      "dur": 5.33,
+      "text": "恢复架构核对，继续为并行工位守住接口边界。",
+      "lang": "zh"
+    },
+    "board-risk_en_ack": {
+      "file": "board-risk_en_ack.mp3",
+      "dur": 3.65,
+      "text": "Noted. I will attach verification checks to this work.",
+      "lang": "en"
+    },
+    "board-risk_en_status": {
+      "file": "board-risk_en_status.mp3",
+      "dur": 5.36,
+      "text": "Risk desk here. I am checking claims against evidence before anything is marked done.",
+      "lang": "en"
+    },
+    "board-risk_en_progress": {
+      "file": "board-risk_en_progress.mp3",
+      "dur": 5.93,
+      "text": "Verification is running on done tasks. Only items with evidence move forward.",
+      "lang": "en"
+    },
+    "board-risk_en_pause": {
+      "file": "board-risk_en_pause.mp3",
+      "dur": 4.06,
+      "text": "Hold confirmed. Unverified items stay flagged and will not ship.",
+      "lang": "en"
+    },
+    "board-risk_en_continue": {
+      "file": "board-risk_en_continue.mp3",
+      "dur": 3.62,
+      "text": "Continuing verification and clearing the review queue.",
+      "lang": "en"
+    },
+    "board-risk_zh_ack": {
+      "file": "board-risk_zh_ack.mp3",
+      "dur": 5.98,
+      "text": "收到。这项任务会同时挂上核验要求，没有证据不算完成。",
+      "lang": "zh"
+    },
+    "board-risk_zh_status": {
+      "file": "board-risk_zh_status.mp3",
+      "dur": 8.62,
+      "text": "风险与核验席位就位。我正在对照证据检查各项结论，拦截未经证实的汇报。",
+      "lang": "zh"
+    },
+    "board-risk_zh_progress": {
+      "file": "board-risk_zh_progress.mp3",
+      "dur": 6.72,
+      "text": "已完成工单正在逐条核验，只有附带验证结果的工单才会放行。",
+      "lang": "zh"
+    },
+    "board-risk_zh_pause": {
+      "file": "board-risk_zh_pause.mp3",
+      "dur": 5.48,
+      "text": "已暂停。未通过核验的条目保持标记，不会对外发布。",
+      "lang": "zh"
+    },
+    "board-risk_zh_continue": {
+      "file": "board-risk_zh_continue.mp3",
+      "dur": 4.21,
+      "text": "继续核验队列，逐条清理待审项目。",
+      "lang": "zh"
+    },
+    "board-exec_en_ack": {
+      "file": "board-exec_en_ack.mp3",
+      "dur": 3.28,
+      "text": "On it. I am sequencing the steps and assigning owners.",
+      "lang": "en"
+    },
+    "board-exec_en_status": {
+      "file": "board-exec_en_status.mp3",
+      "dur": 5.05,
+      "text": "Execution planner here. I am breaking the objective into ordered steps with clear owners.",
+      "lang": "en"
+    },
+    "board-exec_en_progress": {
+      "file": "board-exec_en_progress.mp3",
+      "dur": 5.87,
+      "text": "The plan is broken into parallel tasks. The order of work is clear so teams do not block each other.",
+      "lang": "en"
+    },
+    "board-exec_en_pause": {
+      "file": "board-exec_en_pause.mp3",
+      "dur": 2.93,
+      "text": "Pausing the schedule. I will keep the current order of work.",
+      "lang": "en"
+    },
+    "board-exec_en_continue": {
+      "file": "board-exec_en_continue.mp3",
+      "dur": 3.26,
+      "text": "Schedule started. Next batch of tasks is moving out now.",
+      "lang": "en"
+    },
+    "board-exec_zh_ack": {
+      "file": "board-exec_zh_ack.mp3",
+      "dur": 6.57,
+      "text": "马上安排。我来排定先后顺序，并落实每一步的负责人。",
+      "lang": "zh"
+    },
+    "board-exec_zh_status": {
+      "file": "board-exec_zh_status.mp3",
+      "dur": 6.63,
+      "text": "执行规划席位就位。正在把目标拆成有先后顺序的执行步骤。",
+      "lang": "zh"
+    },
+    "board-exec_zh_progress": {
+      "file": "board-exec_zh_progress.mp3",
+      "dur": 6.7,
+      "text": "计划已拆成并行工单，依赖关系也已标清，避免互相等待。",
+      "lang": "zh"
+    },
+    "board-exec_zh_pause": {
+      "file": "board-exec_zh_pause.mp3",
+      "dur": 4.55,
+      "text": "排期已暂停，当前执行顺序保持不变。",
+      "lang": "zh"
+    },
+    "board-exec_zh_continue": {
+      "file": "board-exec_zh_continue.mp3",
+      "dur": 4.36,
+      "text": "排期已恢复，下一批工单正在派发。",
+      "lang": "zh"
+    },
+    "board-cost_en_ack": {
+      "file": "board-cost_en_ack.mp3",
+      "dur": 3.48,
+      "text": "Understood. I will keep an eye on compute and token spend.",
+      "lang": "en"
+    },
+    "board-cost_en_status": {
+      "file": "board-cost_en_status.mp3",
+      "dur": 4.91,
+      "text": "Compute desk here. I am tracking model usage and compute load so the swarm stays efficient.",
+      "lang": "en"
+    },
+    "board-cost_en_progress": {
+      "file": "board-cost_en_progress.mp3",
+      "dur": 4.97,
+      "text": "Parallel workers are within budget. Idle capacity is going back to the pool now.",
+      "lang": "en"
+    },
+    "board-cost_en_pause": {
+      "file": "board-cost_en_pause.mp3",
+      "dur": 4.05,
+      "text": "Pausing new compute leases. Running jobs are winding down cleanly.",
+      "lang": "en"
+    },
+    "board-cost_en_continue": {
+      "file": "board-cost_en_continue.mp3",
+      "dur": 3.15,
+      "text": "Releasing capacity again. Compute leases are active.",
+      "lang": "en"
+    },
+    "board-cost_zh_ack": {
+      "file": "board-cost_zh_ack.mp3",
+      "dur": 5.98,
+      "text": "明白。我会同步盯着算力占用和令牌消耗，防止无效开销。",
+      "lang": "zh"
+    },
+    "board-cost_zh_status": {
+      "file": "board-cost_zh_status.mp3",
+      "dur": 8.17,
+      "text": "算力席位就位。正在统计模型调用与机器负载，让并行规模保持在合理区间。",
+      "lang": "zh"
+    },
+    "board-cost_zh_progress": {
+      "file": "board-cost_zh_progress.mp3",
+      "dur": 6.56,
+      "text": "并行工位的消耗处于预算内，空闲的临时工人正在释放回资源池。",
+      "lang": "zh"
+    },
+    "board-cost_zh_pause": {
+      "file": "board-cost_zh_pause.mp3",
+      "dur": 5.13,
+      "text": "新的算力租用已暂停，正在运行的任务正在收尾。",
+      "lang": "zh"
+    },
+    "board-cost_zh_continue": {
+      "file": "board-cost_zh_continue.mp3",
+      "dur": 5.05,
+      "text": "算力容量重新开放，新的临时工人可以入场了。",
+      "lang": "zh"
+    },
+    "pm-ada_en_ack": {
+      "file": "pm-ada_en_ack.mp3",
+      "dur": 2.92,
+      "text": "Ticket queued. I am matching it with the right team room.",
+      "lang": "en"
+    },
+    "pm-ada_en_status": {
+      "file": "pm-ada_en_status.mp3",
+      "dur": 5.94,
+      "text": "Delivery manager here. I am tracking open tasks, owners, and acceptance criteria across the floor.",
+      "lang": "en"
+    },
+    "pm-ada_en_progress": {
+      "file": "pm-ada_en_progress.mp3",
+      "dur": 5.51,
+      "text": "Several tasks are in progress and two are in review. Workers are picking up the parallel parts.",
+      "lang": "en"
+    },
+    "pm-ada_en_pause": {
+      "file": "pm-ada_en_pause.mp3",
+      "dur": 3.13,
+      "text": "Holding the queue. No new tasks will start until you say so.",
+      "lang": "en"
+    },
+    "pm-ada_en_continue": {
+      "file": "pm-ada_en_continue.mp3",
+      "dur": 2.9,
+      "text": "Queue is moving again. Next tasks are assigned.",
+      "lang": "en"
+    },
+    "pm-ada_zh_ack": {
+      "file": "pm-ada_zh_ack.mp3",
+      "dur": 5.08,
+      "text": "工单已入队，正在匹配最合适的房间和负责人。",
+      "lang": "zh"
+    },
+    "pm-ada_zh_status": {
+      "file": "pm-ada_zh_status.mp3",
+      "dur": 7.86,
+      "text": "交付项目经理就位。正在跟进各房间工单状态、负责人和验收条件。",
+      "lang": "zh"
+    },
+    "pm-ada_zh_progress": {
+      "file": "pm-ada_zh_progress.mp3",
+      "dur": 7.99,
+      "text": "多张工单正在推进，部分进入评审，临时工人正在承接可拆分的并行部分。",
+      "lang": "zh"
+    },
+    "pm-ada_zh_pause": {
+      "file": "pm-ada_zh_pause.mp3",
+      "dur": 5.04,
+      "text": "工单队列已挂起，在你确认前不会启动新任务。",
+      "lang": "zh"
+    },
+    "pm-ada_zh_continue": {
+      "file": "pm-ada_zh_continue.mp3",
+      "dur": 4.58,
+      "text": "队列恢复流转，下一批工单已开始分派。",
+      "lang": "zh"
+    },
+    "pm-felix_en_ack": {
+      "file": "pm-felix_en_ack.mp3",
+      "dur": 2.78,
+      "text": "Splitting this into parallel work items now.",
+      "lang": "en"
+    },
+    "pm-felix_en_status": {
+      "file": "pm-felix_en_status.mp3",
+      "dur": 5.56,
+      "text": "Swarm manager here. I am coordinating parallel workers through the shared board, not chat.",
+      "lang": "en"
+    },
+    "pm-felix_en_progress": {
+      "file": "pm-felix_en_progress.mp3",
+      "dur": 5.27,
+      "text": "Workers share only their best data on the board. That keeps coordination overhead low.",
+      "lang": "en"
+    },
+    "pm-felix_en_pause": {
+      "file": "pm-felix_en_pause.mp3",
+      "dur": 4.48,
+      "text": "Parallel swarm is pausing new work. Current items are saving state.",
+      "lang": "en"
+    },
+    "pm-felix_en_continue": {
+      "file": "pm-felix_en_continue.mp3",
+      "dur": 4.44,
+      "text": "Swarm is back in motion. Workers are claiming tasks from the queue.",
+      "lang": "en"
+    },
+    "pm-felix_zh_ack": {
+      "file": "pm-felix_zh_ack.mp3",
+      "dur": 4.02,
+      "text": "正在把这项请求拆成互不重叠的并行子任务。",
+      "lang": "zh"
+    },
+    "pm-felix_zh_status": {
+      "file": "pm-felix_zh_status.mp3",
+      "dur": 6.51,
+      "text": "集群项目经理就位。所有工人通过共享看板协作，不靠互相闲聊。",
+      "lang": "zh"
+    },
+    "pm-felix_zh_progress": {
+      "file": "pm-felix_zh_progress.mp3",
+      "dur": 6.78,
+      "text": "工人们只向看板提交最优结果，避免互相干扰，核验员单独检查结果。",
+      "lang": "zh"
+    },
+    "pm-felix_zh_pause": {
+      "file": "pm-felix_zh_pause.mp3",
+      "dur": 5.38,
+      "text": "集群已暂停领取新票，在跑的子任务正在保存中间结果。",
+      "lang": "zh"
+    },
+    "pm-felix_zh_continue": {
+      "file": "pm-felix_zh_continue.mp3",
+      "dur": 4.85,
+      "text": "集群恢复运转，临时工人正在从队列领取新工单。",
+      "lang": "zh"
+    },
+    "pm-iris_en_ack": {
+      "file": "pm-iris_en_ack.mp3",
+      "dur": 3.29,
+      "text": "I will add acceptance checks before assigning this ticket.",
+      "lang": "en"
+    },
+    "pm-iris_en_status": {
+      "file": "pm-iris_en_status.mp3",
+      "dur": 4.19,
+      "text": "Quality manager here. I am reviewing work and checking each one against its spec.",
+      "lang": "en"
+    },
+    "pm-iris_en_progress": {
+      "file": "pm-iris_en_progress.mp3",
+      "dur": 4.93,
+      "text": "Checked items are tagged pass or needs fix. Only clean files move to done.",
+      "lang": "en"
+    },
+    "pm-iris_en_pause": {
+      "file": "pm-iris_en_pause.mp3",
+      "dur": 3.6,
+      "text": "Review queue paused. Pending items are tagged and waiting safely.",
+      "lang": "en"
+    },
+    "pm-iris_en_continue": {
+      "file": "pm-iris_en_continue.mp3",
+      "dur": 3.48,
+      "text": "Items are running again. Working through the pending stack.",
+      "lang": "en"
+    },
+    "pm-iris_zh_ack": {
+      "file": "pm-iris_zh_ack.mp3",
+      "dur": 5.41,
+      "text": "好的，派单前我会先写清验收条件，方便后面逐条核对。",
+      "lang": "zh"
+    },
+    "pm-iris_zh_status": {
+      "file": "pm-iris_zh_status.mp3",
+      "dur": 6.77,
+      "text": "质量项目经理就位。正在对照规格评审交付物，标出需要修改的地方。",
+      "lang": "zh"
+    },
+    "pm-iris_zh_progress": {
+      "file": "pm-iris_zh_progress.mp3",
+      "dur": 6.06,
+      "text": "已审项目分为通过和待修改两类，只有干净的产物会进入完成列。",
+      "lang": "zh"
+    },
+    "pm-iris_zh_pause": {
+      "file": "pm-iris_zh_pause.mp3",
+      "dur": 4.34,
+      "text": "评审队列已暂停，待审项已经做好标记。",
+      "lang": "zh"
+    },
+    "pm-iris_zh_continue": {
+      "file": "pm-iris_zh_continue.mp3",
+      "dur": 4.62,
+      "text": "评审恢复进行，正在逐条处理积压的待审产物。",
+      "lang": "zh"
+    },
+    "pm-owen_en_ack": {
+      "file": "pm-owen_en_ack.mp3",
+      "dur": 3.73,
+      "text": "Got it. I am checking worker slots and intern capacity.",
+      "lang": "en"
+    },
+    "pm-owen_en_status": {
+      "file": "pm-owen_en_status.mp3",
+      "dur": 5.72,
+      "text": "Capacity manager here. I am balancing which tasks run on seats and which go to temporary workers.",
+      "lang": "en"
+    },
+    "pm-owen_en_progress": {
+      "file": "pm-owen_en_progress.mp3",
+      "dur": 5.82,
+      "text": "Most seats are busy with steady work. Extra parallel steps are delegated to off floor workers.",
+      "lang": "en"
+    },
+    "pm-owen_en_pause": {
+      "file": "pm-owen_en_pause.mp3",
+      "dur": 3.7,
+      "text": "Capacity allocation paused. Intern count is holding steady.",
+      "lang": "en"
+    },
+    "pm-owen_en_continue": {
+      "file": "pm-owen_en_continue.mp3",
+      "dur": 4.99,
+      "text": "Capacity allocation is live again. Bringing workers back onto tasks.",
+      "lang": "en"
+    },
+    "pm-owen_zh_ack": {
+      "file": "pm-owen_zh_ack.mp3",
+      "dur": 4.85,
+      "text": "收到。我先核对工位和临时工人的承载能力再分派。",
+      "lang": "zh"
+    },
+    "pm-owen_zh_status": {
+      "file": "pm-owen_zh_status.mp3",
+      "dur": 6.15,
+      "text": "资源项目经理就位。正在平衡常驻工位与临时工人之间的任务分配。",
+      "lang": "zh"
+    },
+    "pm-owen_zh_progress": {
+      "file": "pm-owen_zh_progress.mp3",
+      "dur": 6.05,
+      "text": "常驻席位专注核心任务，额外的并行子步骤正交由临时工人处理。",
+      "lang": "zh"
+    },
+    "pm-owen_zh_pause": {
+      "file": "pm-owen_zh_pause.mp3",
+      "dur": 4.36,
+      "text": "资源调度已暂停，临时工人规模保持不变。",
+      "lang": "zh"
+    },
+    "pm-owen_zh_continue": {
+      "file": "pm-owen_zh_continue.mp3",
+      "dur": 4.92,
+      "text": "资源调度已恢复，临时工人正在重新入场接活。",
+      "lang": "zh"
+    },
+    "lead-01_en_ack": {
+      "file": "lead-01_en_ack.mp3",
+      "dur": 3.97,
+      "text": "Room one lead here. Taking your instruction onto our board now.",
+      "lang": "en"
+    },
+    "lead-01_en_status": {
+      "file": "lead-01_en_status.mp3",
+      "dur": 4.1,
+      "text": "Room one here. My team is working on layout review and visual checks.",
+      "lang": "en"
+    },
+    "lead-01_en_progress": {
+      "file": "lead-01_en_progress.mp3",
+      "dur": 4.83,
+      "text": "In room one, the main steps are moving along and the lead is checking data before reporting.",
+      "lang": "en"
+    },
+    "lead-01_en_pause": {
+      "file": "lead-01_en_pause.mp3",
+      "dur": 3.6,
+      "text": "Room one is pausing. We will hold our screens where they are.",
+      "lang": "en"
+    },
+    "lead-01_en_continue": {
+      "file": "lead-01_en_continue.mp3",
+      "dur": 4.5,
+      "text": "Room one is moving again. Picking up layout review and visual checks.",
+      "lang": "en"
+    },
+    "lead-01_zh_ack": {
+      "file": "lead-01_zh_ack.mp3",
+      "dur": 5.32,
+      "text": "收到，这里是一号房协调人，指令已经记下并分派。",
+      "lang": "zh"
+    },
+    "lead-01_zh_status": {
+      "file": "lead-01_zh_status.mp3",
+      "dur": 5.96,
+      "text": "这里是一号房。我们组正在推进界面布局核查与视觉走查。",
+      "lang": "zh"
+    },
+    "lead-01_zh_progress": {
+      "file": "lead-01_zh_progress.mp3",
+      "dur": 7.88,
+      "text": "一号房目前进展正常，协调席正在核对各项结果，确认无误后再汇报。",
+      "lang": "zh"
+    },
+    "lead-01_zh_pause": {
+      "file": "lead-01_zh_pause.mp3",
+      "dur": 4.49,
+      "text": "一号房已暂停推进，屏幕保持当前进度。",
+      "lang": "zh"
+    },
+    "lead-01_zh_continue": {
+      "file": "lead-01_zh_continue.mp3",
+      "dur": 5.71,
+      "text": "一号房恢复工作，继续推进界面布局核查与视觉走查。",
+      "lang": "zh"
+    },
+    "lead-02_en_ack": {
+      "file": "lead-02_en_ack.mp3",
+      "dur": 3.94,
+      "text": "Room two lead here. Taking your instruction onto our board now.",
+      "lang": "en"
+    },
+    "lead-02_en_status": {
+      "file": "lead-02_en_status.mp3",
+      "dur": 4.52,
+      "text": "Room two here. My team is working on workflow diagrams and form checks.",
+      "lang": "en"
+    },
+    "lead-02_en_progress": {
+      "file": "lead-02_en_progress.mp3",
+      "dur": 5.07,
+      "text": "In room two, the main steps are moving along and the lead is checking data before reporting.",
+      "lang": "en"
+    },
+    "lead-02_en_pause": {
+      "file": "lead-02_en_pause.mp3",
+      "dur": 3.69,
+      "text": "Room two is pausing. We will hold our screens where they are.",
+      "lang": "en"
+    },
+    "lead-02_en_continue": {
+      "file": "lead-02_en_continue.mp3",
+      "dur": 4.78,
+      "text": "Room two is moving again. Picking up workflow diagrams and form checks.",
+      "lang": "en"
+    },
+    "lead-02_zh_ack": {
+      "file": "lead-02_zh_ack.mp3",
+      "dur": 4.66,
+      "text": "收到，这里是二号房协调人，指令已经记下并分派。",
+      "lang": "zh"
+    },
+    "lead-02_zh_status": {
+      "file": "lead-02_zh_status.mp3",
+      "dur": 5.36,
+      "text": "这里是二号房。我们组正在推进流程图绘制与表单核对。",
+      "lang": "zh"
+    },
+    "lead-02_zh_progress": {
+      "file": "lead-02_zh_progress.mp3",
+      "dur": 7.07,
+      "text": "二号房目前进展正常，协调席正在核对各项结果，确认无误后再汇报。",
+      "lang": "zh"
+    },
+    "lead-02_zh_pause": {
+      "file": "lead-02_zh_pause.mp3",
+      "dur": 4.03,
+      "text": "二号房已暂停推进，屏幕保持当前进度。",
+      "lang": "zh"
+    },
+    "lead-02_zh_continue": {
+      "file": "lead-02_zh_continue.mp3",
+      "dur": 5.06,
+      "text": "二号房恢复工作，继续推进流程图绘制与表单核对。",
+      "lang": "zh"
+    },
+    "lead-03_en_ack": {
+      "file": "lead-03_en_ack.mp3",
+      "dur": 4.11,
+      "text": "Room three lead here. Taking your instruction onto our board now.",
+      "lang": "en"
+    },
+    "lead-03_en_status": {
+      "file": "lead-03_en_status.mp3",
+      "dur": 4.26,
+      "text": "Room three here. My team is working on report drafts and reference links.",
+      "lang": "en"
+    },
+    "lead-03_en_progress": {
+      "file": "lead-03_en_progress.mp3",
+      "dur": 5.01,
+      "text": "In room three, the main steps are moving along and the lead is checking data before reporting.",
+      "lang": "en"
+    },
+    "lead-03_en_pause": {
+      "file": "lead-03_en_pause.mp3",
+      "dur": 3.91,
+      "text": "Room three is pausing. We will hold our screens where they are.",
+      "lang": "en"
+    },
+    "lead-03_en_continue": {
+      "file": "lead-03_en_continue.mp3",
+      "dur": 4.82,
+      "text": "Room three is moving again. Picking up report drafts and reference links.",
+      "lang": "en"
+    },
+    "lead-03_zh_ack": {
+      "file": "lead-03_zh_ack.mp3",
+      "dur": 5.34,
+      "text": "收到，这里是三号房协调人，指令已经记下并分派。",
+      "lang": "zh"
+    },
+    "lead-03_zh_status": {
+      "file": "lead-03_zh_status.mp3",
+      "dur": 5.63,
+      "text": "这里是三号房。我们组正在推进报告起草与参考链接整理。",
+      "lang": "zh"
+    },
+    "lead-03_zh_progress": {
+      "file": "lead-03_zh_progress.mp3",
+      "dur": 7.75,
+      "text": "三号房目前进展正常，协调席正在核对各项结果，确认无误后再汇报。",
+      "lang": "zh"
+    },
+    "lead-03_zh_pause": {
+      "file": "lead-03_zh_pause.mp3",
+      "dur": 4.58,
+      "text": "三号房已暂停推进，屏幕保持当前进度。",
+      "lang": "zh"
+    },
+    "lead-03_zh_continue": {
+      "file": "lead-03_zh_continue.mp3",
+      "dur": 5.51,
+      "text": "三号房恢复工作，继续推进报告起草与参考链接整理。",
+      "lang": "zh"
+    },
+    "lead-04_en_ack": {
+      "file": "lead-04_en_ack.mp3",
+      "dur": 3.82,
+      "text": "Room four lead here. Taking your instruction onto our board now.",
+      "lang": "en"
+    },
+    "lead-04_en_status": {
+      "file": "lead-04_en_status.mp3",
+      "dur": 4.38,
+      "text": "Room four here. My team is working on research notes and comparison sheets.",
+      "lang": "en"
+    },
+    "lead-04_en_progress": {
+      "file": "lead-04_en_progress.mp3",
+      "dur": 4.81,
+      "text": "In room four, the main steps are moving along and the lead is checking data before reporting.",
+      "lang": "en"
+    },
+    "lead-04_en_pause": {
+      "file": "lead-04_en_pause.mp3",
+      "dur": 3.5,
+      "text": "Room four is pausing. We will hold our screens where they are.",
+      "lang": "en"
+    },
+    "lead-04_en_continue": {
+      "file": "lead-04_en_continue.mp3",
+      "dur": 4.49,
+      "text": "Room four is moving again. Picking up research notes and comparison sheets.",
+      "lang": "en"
+    },
+    "lead-04_zh_ack": {
+      "file": "lead-04_zh_ack.mp3",
+      "dur": 5.15,
+      "text": "收到，这里是四号房协调人，指令已经记下并分派。",
+      "lang": "zh"
+    },
+    "lead-04_zh_status": {
+      "file": "lead-04_zh_status.mp3",
+      "dur": 5.06,
+      "text": "这里是四号房。我们组正在推进调研笔记与对比表整理。",
+      "lang": "zh"
+    },
+    "lead-04_zh_progress": {
+      "file": "lead-04_zh_progress.mp3",
+      "dur": 7.81,
+      "text": "四号房目前进展正常，协调席正在核对各项结果，确认无误后再汇报。",
+      "lang": "zh"
+    },
+    "lead-04_zh_pause": {
+      "file": "lead-04_zh_pause.mp3",
+      "dur": 4.28,
+      "text": "四号房已暂停推进，屏幕保持当前进度。",
+      "lang": "zh"
+    },
+    "lead-04_zh_continue": {
+      "file": "lead-04_zh_continue.mp3",
+      "dur": 5.34,
+      "text": "四号房恢复工作，继续推进调研笔记与对比表整理。",
+      "lang": "zh"
+    },
+    "lead-05_en_ack": {
+      "file": "lead-05_en_ack.mp3",
+      "dur": 3.78,
+      "text": "Room five lead here. Taking your instruction onto our board now.",
+      "lang": "en"
+    },
+    "lead-05_en_status": {
+      "file": "lead-05_en_status.mp3",
+      "dur": 3.96,
+      "text": "Room five here. My team is working on build checks and regression review.",
+      "lang": "en"
+    },
+    "lead-05_en_progress": {
+      "file": "lead-05_en_progress.mp3",
+      "dur": 4.62,
+      "text": "In room five, the main steps are moving along and the lead is checking data before reporting.",
+      "lang": "en"
+    },
+    "lead-05_en_pause": {
+      "file": "lead-05_en_pause.mp3",
+      "dur": 3.68,
+      "text": "Room five is pausing. We will hold our screens where they are.",
+      "lang": "en"
+    },
+    "lead-05_en_continue": {
+      "file": "lead-05_en_continue.mp3",
+      "dur": 4.4,
+      "text": "Room five is moving again. Picking up build checks and regression review.",
+      "lang": "en"
+    },
+    "lead-05_zh_ack": {
+      "file": "lead-05_zh_ack.mp3",
+      "dur": 5.71,
+      "text": "收到，这里是五号房协调人，指令已经记下并分派。",
+      "lang": "zh"
+    },
+    "lead-05_zh_status": {
+      "file": "lead-05_zh_status.mp3",
+      "dur": 5.96,
+      "text": "这里是五号房。我们组正在推进构建检查与回归核对。",
+      "lang": "zh"
+    },
+    "lead-05_zh_progress": {
+      "file": "lead-05_zh_progress.mp3",
+      "dur": 8.68,
+      "text": "五号房目前进展正常，协调席正在核对各项结果，确认无误后再汇报。",
+      "lang": "zh"
+    },
+    "lead-05_zh_pause": {
+      "file": "lead-05_zh_pause.mp3",
+      "dur": 5.15,
+      "text": "五号房已暂停推进，屏幕保持当前进度。",
+      "lang": "zh"
+    },
+    "lead-05_zh_continue": {
+      "file": "lead-05_zh_continue.mp3",
+      "dur": 5.81,
+      "text": "五号房恢复工作，继续推进构建检查与回归核对。",
+      "lang": "zh"
+    },
+    "lead-06_en_ack": {
+      "file": "lead-06_en_ack.mp3",
+      "dur": 4.05,
+      "text": "Room six lead here. Taking your instruction onto our board now.",
+      "lang": "en"
+    },
+    "lead-06_en_status": {
+      "file": "lead-06_en_status.mp3",
+      "dur": 4.41,
+      "text": "Room six here. My team is working on delivery steps and schedule follow up.",
+      "lang": "en"
+    },
+    "lead-06_en_progress": {
+      "file": "lead-06_en_progress.mp3",
+      "dur": 5.33,
+      "text": "In room six, the main steps are moving along and the lead is checking data before reporting.",
+      "lang": "en"
+    },
+    "lead-06_en_pause": {
+      "file": "lead-06_en_pause.mp3",
+      "dur": 3.77,
+      "text": "Room six is pausing. We will hold our screens where they are.",
+      "lang": "en"
+    },
+    "lead-06_en_continue": {
+      "file": "lead-06_en_continue.mp3",
+      "dur": 4.92,
+      "text": "Room six is moving again. Picking up delivery steps and schedule follow up.",
+      "lang": "en"
+    },
+    "lead-06_zh_ack": {
+      "file": "lead-06_zh_ack.mp3",
+      "dur": 5.19,
+      "text": "收到，这里是六号房协调人，指令已经记下并分派。",
+      "lang": "zh"
+    },
+    "lead-06_zh_status": {
+      "file": "lead-06_zh_status.mp3",
+      "dur": 5.62,
+      "text": "这里是六号房。我们组正在推进交付步骤跟进与排期检查。",
+      "lang": "zh"
+    },
+    "lead-06_zh_progress": {
+      "file": "lead-06_zh_progress.mp3",
+      "dur": 7.43,
+      "text": "六号房目前进展正常，协调席正在核对各项结果，确认无误后再汇报。",
+      "lang": "zh"
+    },
+    "lead-06_zh_pause": {
+      "file": "lead-06_zh_pause.mp3",
+      "dur": 4.15,
+      "text": "六号房已暂停推进，屏幕保持当前进度。",
+      "lang": "zh"
+    },
+    "lead-06_zh_continue": {
+      "file": "lead-06_zh_continue.mp3",
+      "dur": 5.42,
+      "text": "六号房恢复工作，继续推进交付步骤跟进与排期检查。",
+      "lang": "zh"
+    },
+    "lead-07_en_ack": {
+      "file": "lead-07_en_ack.mp3",
+      "dur": 3.99,
+      "text": "Room seven lead here. Taking your instruction onto our board now.",
+      "lang": "en"
+    },
+    "lead-07_en_status": {
+      "file": "lead-07_en_status.mp3",
+      "dur": 4.36,
+      "text": "Room seven here. My team is working on summary notes and metric checks.",
+      "lang": "en"
+    },
+    "lead-07_en_progress": {
+      "file": "lead-07_en_progress.mp3",
+      "dur": 5.12,
+      "text": "In room seven, the main steps are moving along and the lead is checking data before reporting.",
+      "lang": "en"
+    },
+    "lead-07_en_pause": {
+      "file": "lead-07_en_pause.mp3",
+      "dur": 3.89,
+      "text": "Room seven is pausing. We will hold our screens where they are.",
+      "lang": "en"
+    },
+    "lead-07_en_continue": {
+      "file": "lead-07_en_continue.mp3",
+      "dur": 4.81,
+      "text": "Room seven is moving again. Picking up summary notes and metric checks.",
+      "lang": "en"
+    },
+    "lead-07_zh_ack": {
+      "file": "lead-07_zh_ack.mp3",
+      "dur": 4.75,
+      "text": "收到，这里是七号房协调人，指令已经记下并分派。",
+      "lang": "zh"
+    },
+    "lead-07_zh_status": {
+      "file": "lead-07_zh_status.mp3",
+      "dur": 5.11,
+      "text": "这里是七号房。我们组正在推进汇总说明与指标核对。",
+      "lang": "zh"
+    },
+    "lead-07_zh_progress": {
+      "file": "lead-07_zh_progress.mp3",
+      "dur": 6.82,
+      "text": "七号房目前进展正常，协调席正在核对各项结果，确认无误后再汇报。",
+      "lang": "zh"
+    },
+    "lead-07_zh_pause": {
+      "file": "lead-07_zh_pause.mp3",
+      "dur": 3.94,
+      "text": "七号房已暂停推进，屏幕保持当前进度。",
+      "lang": "zh"
+    },
+    "lead-07_zh_continue": {
+      "file": "lead-07_zh_continue.mp3",
+      "dur": 4.81,
+      "text": "七号房恢复工作，继续推进汇总说明与指标核对。",
+      "lang": "zh"
+    },
+    "generic_en_ack": {
+      "file": "generic_en_ack.mp3",
+      "dur": 2.92,
+      "text": "Intern unit acknowledged. Adding this to my task queue.",
+      "lang": "en"
+    },
+    "generic_en_status": {
+      "file": "generic_en_status.mp3",
+      "dur": 3.97,
+      "text": "Temporary intern here. Executing assigned ticket steps on the virtual desktop.",
+      "lang": "en"
+    },
+    "generic_en_progress": {
+      "file": "generic_en_progress.mp3",
+      "dur": 4.59,
+      "text": "Making steady progress on my assigned sub task. Data will go to the shared board.",
+      "lang": "en"
+    },
+    "generic_en_pause": {
+      "file": "generic_en_pause.mp3",
+      "dur": 1.93,
+      "text": "Intern unit pausing current step.",
+      "lang": "en"
+    },
+    "generic_en_continue": {
+      "file": "generic_en_continue.mp3",
+      "dur": 2.44,
+      "text": "Intern unit resuming task execution.",
+      "lang": "en"
+    },
+    "generic_zh_ack": {
+      "file": "generic_zh_ack.mp3",
+      "dur": 4.7,
+      "text": "临时执行席收到，已加入当前工单队列。",
+      "lang": "zh"
+    },
+    "generic_zh_status": {
+      "file": "generic_zh_status.mp3",
+      "dur": 5.29,
+      "text": "我是临时工人，正在虚拟桌面上执行分配给我的子任务。",
+      "lang": "zh"
+    },
+    "generic_zh_progress": {
+      "file": "generic_zh_progress.mp3",
+      "dur": 4.91,
+      "text": "子任务推进正常，结果会汇总到共享看板。",
+      "lang": "zh"
+    },
+    "generic_zh_pause": {
+      "file": "generic_zh_pause.mp3",
+      "dur": 2.56,
+      "text": "临时工人暂停当前步骤。",
+      "lang": "zh"
+    },
+    "generic_zh_continue": {
+      "file": "generic_zh_continue.mp3",
+      "dur": 2.92,
+      "text": "临时工人继续执行当前工单。",
+      "lang": "zh"
+    }
+  },
+  "personas": {
+    "board-chair": {
+      "name": "Mara",
+      "role": "Chair",
+      "en": {
+        "ack": "board-chair_en_ack",
+        "status": "board-chair_en_status",
+        "progress": "board-chair_en_progress",
+        "pause": "board-chair_en_pause",
+        "continue": "board-chair_en_continue"
+      },
+      "zh": {
+        "ack": "board-chair_zh_ack",
+        "status": "board-chair_zh_status",
+        "progress": "board-chair_zh_progress",
+        "pause": "board-chair_zh_pause",
+        "continue": "board-chair_zh_continue"
+      }
+    },
+    "board-strategy": {
+      "name": "Julian",
+      "role": "Strategy",
+      "en": {
+        "ack": "board-strategy_en_ack",
+        "status": "board-strategy_en_status",
+        "progress": "board-strategy_en_progress",
+        "pause": "board-strategy_en_pause",
+        "continue": "board-strategy_en_continue"
+      },
+      "zh": {
+        "ack": "board-strategy_zh_ack",
+        "status": "board-strategy_zh_status",
+        "progress": "board-strategy_zh_progress",
+        "pause": "board-strategy_zh_pause",
+        "continue": "board-strategy_zh_continue"
+      }
+    },
+    "board-arch": {
+      "name": "Edith",
+      "role": "Architecture",
+      "en": {
+        "ack": "board-arch_en_ack",
+        "status": "board-arch_en_status",
+        "progress": "board-arch_en_progress",
+        "pause": "board-arch_en_pause",
+        "continue": "board-arch_en_continue"
+      },
+      "zh": {
+        "ack": "board-arch_zh_ack",
+        "status": "board-arch_zh_status",
+        "progress": "board-arch_zh_progress",
+        "pause": "board-arch_zh_pause",
+        "continue": "board-arch_zh_continue"
+      }
+    },
+    "board-risk": {
+      "name": "Theo",
+      "role": "Risk & Verification",
+      "en": {
+        "ack": "board-risk_en_ack",
+        "status": "board-risk_en_status",
+        "progress": "board-risk_en_progress",
+        "pause": "board-risk_en_pause",
+        "continue": "board-risk_en_continue"
+      },
+      "zh": {
+        "ack": "board-risk_zh_ack",
+        "status": "board-risk_zh_status",
+        "progress": "board-risk_zh_progress",
+        "pause": "board-risk_zh_pause",
+        "continue": "board-risk_zh_continue"
+      }
+    },
+    "board-exec": {
+      "name": "Priya",
+      "role": "Execution Planning",
+      "en": {
+        "ack": "board-exec_en_ack",
+        "status": "board-exec_en_status",
+        "progress": "board-exec_en_progress",
+        "pause": "board-exec_en_pause",
+        "continue": "board-exec_en_continue"
+      },
+      "zh": {
+        "ack": "board-exec_zh_ack",
+        "status": "board-exec_zh_status",
+        "progress": "board-exec_zh_progress",
+        "pause": "board-exec_zh_pause",
+        "continue": "board-exec_zh_continue"
+      }
+    },
+    "board-cost": {
+      "name": "Hugo",
+      "role": "Cost & Compute",
+      "en": {
+        "ack": "board-cost_en_ack",
+        "status": "board-cost_en_status",
+        "progress": "board-cost_en_progress",
+        "pause": "board-cost_en_pause",
+        "continue": "board-cost_en_continue"
+      },
+      "zh": {
+        "ack": "board-cost_zh_ack",
+        "status": "board-cost_zh_status",
+        "progress": "board-cost_zh_progress",
+        "pause": "board-cost_zh_pause",
+        "continue": "board-cost_zh_continue"
+      }
+    },
+    "pm-ada": {
+      "name": "Ada",
+      "role": "Delivery PM",
+      "en": {
+        "ack": "pm-ada_en_ack",
+        "status": "pm-ada_en_status",
+        "progress": "pm-ada_en_progress",
+        "pause": "pm-ada_en_pause",
+        "continue": "pm-ada_en_continue"
+      },
+      "zh": {
+        "ack": "pm-ada_zh_ack",
+        "status": "pm-ada_zh_status",
+        "progress": "pm-ada_zh_progress",
+        "pause": "pm-ada_zh_pause",
+        "continue": "pm-ada_zh_continue"
+      }
+    },
+    "pm-felix": {
+      "name": "Felix",
+      "role": "Swarm PM",
+      "en": {
+        "ack": "pm-felix_en_ack",
+        "status": "pm-felix_en_status",
+        "progress": "pm-felix_en_progress",
+        "pause": "pm-felix_en_pause",
+        "continue": "pm-felix_en_continue"
+      },
+      "zh": {
+        "ack": "pm-felix_zh_ack",
+        "status": "pm-felix_zh_status",
+        "progress": "pm-felix_zh_progress",
+        "pause": "pm-felix_zh_pause",
+        "continue": "pm-felix_zh_continue"
+      }
+    },
+    "pm-iris": {
+      "name": "Iris",
+      "role": "Quality PM",
+      "en": {
+        "ack": "pm-iris_en_ack",
+        "status": "pm-iris_en_status",
+        "progress": "pm-iris_en_progress",
+        "pause": "pm-iris_en_pause",
+        "continue": "pm-iris_en_continue"
+      },
+      "zh": {
+        "ack": "pm-iris_zh_ack",
+        "status": "pm-iris_zh_status",
+        "progress": "pm-iris_zh_progress",
+        "pause": "pm-iris_zh_pause",
+        "continue": "pm-iris_zh_continue"
+      }
+    },
+    "pm-owen": {
+      "name": "Owen",
+      "role": "Compute PM",
+      "en": {
+        "ack": "pm-owen_en_ack",
+        "status": "pm-owen_en_status",
+        "progress": "pm-owen_en_progress",
+        "pause": "pm-owen_en_pause",
+        "continue": "pm-owen_en_continue"
+      },
+      "zh": {
+        "ack": "pm-owen_zh_ack",
+        "status": "pm-owen_zh_status",
+        "progress": "pm-owen_zh_progress",
+        "pause": "pm-owen_zh_pause",
+        "continue": "pm-owen_zh_continue"
+      }
+    },
+    "lead-01": {
+      "name": "Lin",
+      "role": "Room 1 Lead",
+      "en": {
+        "ack": "lead-01_en_ack",
+        "status": "lead-01_en_status",
+        "progress": "lead-01_en_progress",
+        "pause": "lead-01_en_pause",
+        "continue": "lead-01_en_continue"
+      },
+      "zh": {
+        "ack": "lead-01_zh_ack",
+        "status": "lead-01_zh_status",
+        "progress": "lead-01_zh_progress",
+        "pause": "lead-01_zh_pause",
+        "continue": "lead-01_zh_continue"
+      }
+    },
+    "lead-02": {
+      "name": "Chen",
+      "role": "Room 2 Lead",
+      "en": {
+        "ack": "lead-02_en_ack",
+        "status": "lead-02_en_status",
+        "progress": "lead-02_en_progress",
+        "pause": "lead-02_en_pause",
+        "continue": "lead-02_en_continue"
+      },
+      "zh": {
+        "ack": "lead-02_zh_ack",
+        "status": "lead-02_zh_status",
+        "progress": "lead-02_zh_progress",
+        "pause": "lead-02_zh_pause",
+        "continue": "lead-02_zh_continue"
+      }
+    },
+    "lead-03": {
+      "name": "Zhou",
+      "role": "Room 3 Lead",
+      "en": {
+        "ack": "lead-03_en_ack",
+        "status": "lead-03_en_status",
+        "progress": "lead-03_en_progress",
+        "pause": "lead-03_en_pause",
+        "continue": "lead-03_en_continue"
+      },
+      "zh": {
+        "ack": "lead-03_zh_ack",
+        "status": "lead-03_zh_status",
+        "progress": "lead-03_zh_progress",
+        "pause": "lead-03_zh_pause",
+        "continue": "lead-03_zh_continue"
+      }
+    },
+    "lead-04": {
+      "name": "Wu",
+      "role": "Room 4 Lead",
+      "en": {
+        "ack": "lead-04_en_ack",
+        "status": "lead-04_en_status",
+        "progress": "lead-04_en_progress",
+        "pause": "lead-04_en_pause",
+        "continue": "lead-04_en_continue"
+      },
+      "zh": {
+        "ack": "lead-04_zh_ack",
+        "status": "lead-04_zh_status",
+        "progress": "lead-04_zh_progress",
+        "pause": "lead-04_zh_pause",
+        "continue": "lead-04_zh_continue"
+      }
+    },
+    "lead-05": {
+      "name": "Xu",
+      "role": "Room 5 Lead",
+      "en": {
+        "ack": "lead-05_en_ack",
+        "status": "lead-05_en_status",
+        "progress": "lead-05_en_progress",
+        "pause": "lead-05_en_pause",
+        "continue": "lead-05_en_continue"
+      },
+      "zh": {
+        "ack": "lead-05_zh_ack",
+        "status": "lead-05_zh_status",
+        "progress": "lead-05_zh_progress",
+        "pause": "lead-05_zh_pause",
+        "continue": "lead-05_zh_continue"
+      }
+    },
+    "lead-06": {
+      "name": "Sun",
+      "role": "Room 6 Lead",
+      "en": {
+        "ack": "lead-06_en_ack",
+        "status": "lead-06_en_status",
+        "progress": "lead-06_en_progress",
+        "pause": "lead-06_en_pause",
+        "continue": "lead-06_en_continue"
+      },
+      "zh": {
+        "ack": "lead-06_zh_ack",
+        "status": "lead-06_zh_status",
+        "progress": "lead-06_zh_progress",
+        "pause": "lead-06_zh_pause",
+        "continue": "lead-06_zh_continue"
+      }
+    },
+    "lead-07": {
+      "name": "He",
+      "role": "Room 7 Lead",
+      "en": {
+        "ack": "lead-07_en_ack",
+        "status": "lead-07_en_status",
+        "progress": "lead-07_en_progress",
+        "pause": "lead-07_en_pause",
+        "continue": "lead-07_en_continue"
+      },
+      "zh": {
+        "ack": "lead-07_zh_ack",
+        "status": "lead-07_zh_status",
+        "progress": "lead-07_zh_progress",
+        "pause": "lead-07_zh_pause",
+        "continue": "lead-07_zh_continue"
+      }
+    }
+  },
+  "generic": {
+    "en": {
+      "ack": "generic_en_ack",
+      "status": "generic_en_status",
+      "progress": "generic_en_progress",
+      "pause": "generic_en_pause",
+      "continue": "generic_en_continue"
+    },
+    "zh": {
+      "ack": "generic_zh_ack",
+      "status": "generic_zh_status",
+      "progress": "generic_zh_progress",
+      "pause": "generic_zh_pause",
+      "continue": "generic_zh_continue"
+    }
+  },
+  "seatToPersona": {
+    "ws-open-skydive-01": "lead-01",
+    "ws-open-skydive-02": "generic",
+    "ws-open-skydive-03": "generic",
+    "ws-open-skydive-04": "generic",
+    "ws-open-skydive-05": "generic",
+    "ws-open-skydive-06": "generic",
+    "ws-open-skydive-07": "generic",
+    "ws-open-skydive-08": "generic",
+    "ws-openjiuwen-01": "lead-02",
+    "ws-openjiuwen-02": "generic",
+    "ws-openjiuwen-03": "generic",
+    "ws-openjiuwen-04": "generic",
+    "ws-openjiuwen-05": "generic",
+    "ws-openjiuwen-06": "generic",
+    "ws-openjiuwen-07": "generic",
+    "ws-openjiuwen-08": "generic",
+    "ws-octos-01": "lead-03",
+    "ws-octos-02": "generic",
+    "ws-octos-03": "generic",
+    "ws-octos-04": "generic",
+    "ws-octos-05": "generic",
+    "ws-octos-06": "generic",
+    "ws-octos-07": "generic",
+    "ws-octos-08": "generic",
+    "ws-pi-agent-01": "lead-04",
+    "ws-pi-agent-02": "generic",
+    "ws-pi-agent-03": "generic",
+    "ws-pi-agent-04": "generic",
+    "ws-pi-agent-05": "generic",
+    "ws-pi-agent-06": "generic",
+    "ws-pi-agent-07": "generic",
+    "ws-pi-agent-08": "generic",
+    "ws-codex-01": "lead-05",
+    "ws-codex-02": "generic",
+    "ws-codex-03": "generic",
+    "ws-codex-04": "generic",
+    "ws-codex-05": "generic",
+    "ws-codex-06": "generic",
+    "ws-codex-07": "generic",
+    "ws-codex-08": "generic",
+    "ws-workbuddy-01": "lead-06",
+    "ws-workbuddy-02": "generic",
+    "ws-workbuddy-03": "generic",
+    "ws-workbuddy-04": "generic",
+    "ws-workbuddy-05": "generic",
+    "ws-workbuddy-06": "generic",
+    "ws-workbuddy-07": "generic",
+    "ws-workbuddy-08": "generic",
+    "ws-kimi-code-01": "lead-07",
+    "ws-kimi-code-02": "generic",
+    "ws-kimi-code-03": "generic",
+    "ws-kimi-code-04": "generic",
+    "ws-kimi-code-05": "generic",
+    "ws-kimi-code-06": "generic",
+    "ws-kimi-code-07": "generic",
+    "ws-kimi-code-08": "generic"
+  }
+}
