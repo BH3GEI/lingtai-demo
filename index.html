@@ -6,6 +6,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>灵台 Lingtai — WebGPU + WebXR Virtual Agent Office</title>
     <style>
+      #boot-status {
+        position: fixed;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        background: #f1ece3;
+        color: #222528;
+        z-index: 2;
+        pointer-events: none;
+        font-size: 13px;
+      }
+      #boot-status b { font-size: 20px; letter-spacing: 0.04em; }
+      #boot-status span { color: #5d6470; font-size: 13px; }
       * { box-sizing: border-box; margin: 0; padding: 0; }
       html, body, #scene-root {
         width: 100%;
@@ -124,9 +140,10 @@
         color: #F4F2ED;
       }
     </style>
-    <script type="module" crossorigin src="./assets/index-DOoVpkTB.js"></script>
+    <script type="module" crossorigin src="./assets/index-qZGXXsdc.js"></script>
   </head>
   <body>
+    <div id="boot-status" role="status" aria-live="polite"><b>灵台 Lingtai</b><span>正在初始化 3D 办公空间与演示数据…</span></div>
     <div id="scene-root"></div>
     <div id="bridge-trigger">
       <span id="conn-label">DEMO SIMULATION</span>
