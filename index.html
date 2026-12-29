@@ -140,10 +140,35 @@
         color: #F4F2ED;
       }
     </style>
-    <script type="module" crossorigin src="./assets/index-qZGXXsdc.js"></script>
+    <script type="module" crossorigin src="./assets/index-B6bBZv4k.js"></script>
   </head>
   <body>
     <div id="boot-status" role="status" aria-live="polite"><b>灵台 Lingtai</b><span>正在初始化 3D 办公空间与演示数据…</span></div>
+    <script>
+      (function () {
+        var startMs = Date.now();
+        var retryBtn = null;
+        var timer = window.setInterval(function () {
+          var box = document.getElementById('boot-status');
+          if (!box) { window.clearInterval(timer); return; }
+          var sec = Math.floor((Date.now() - startMs) / 1000);
+          var span = box.querySelector('span');
+          if (sec >= 10 && sec < 20 && span) {
+            span.textContent = '正在加载 3D 场景资源与渲染后端（已等待 ' + sec + ' 秒），网络或显卡繁忙时可能稍慢…';
+          }
+          if (sec >= 20 && !retryBtn) {
+            if (span) span.textContent = '3D 场景加载已超过 20 秒，可能是网络较慢或显卡并发繁忙。可继续稍候，或点击下方按钮重新加载。';
+            retryBtn = document.createElement('button');
+            retryBtn.type = 'button';
+            retryBtn.textContent = '重新加载页面';
+            retryBtn.style.cssText = 'pointer-events:auto;cursor:pointer;padding:8px 18px;border-radius:6px;border:1px solid #222528;background:#222528;color:#f4f2ed;font-size:13px;font-weight:600';
+            retryBtn.addEventListener('click', function () { window.location.reload(); });
+            box.appendChild(retryBtn);
+          }
+        }, 1000);
+        if (document.currentScript) document.currentScript.remove();
+      })();
+    </script>
     <div id="scene-root"></div>
     <div id="bridge-trigger">
       <span id="conn-label">DEMO SIMULATION</span>
